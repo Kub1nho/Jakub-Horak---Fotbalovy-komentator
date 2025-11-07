@@ -1,0 +1,75 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+}
+
+.profile-img {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  border: 5px solid #fff;
+}
+
+.stat-box {
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  margin: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.icon {
+  width: 35px;
+  margin: 0 10px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s ease;
+}
+
+.icon:hover {
+  transform: scale(1.2);
+}
+
+footer {
+  margin-top: 60px;
+}
+
+#statistiky h2 {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #212529;
+}
+
+#statistiky p.text-muted {
+  font-style: italic;
+  font-size: 1.1rem;
+}
+
+.icon-mic {
+  filter: brightness(0);
+  opacity: 0.8;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+#statistiky h2:hover .icon-mic {
+  transform: rotate(-10deg) scale(1.1);
+  opacity: 1;
+}
+.video-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
